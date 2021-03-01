@@ -1,0 +1,1 @@
+My plan is to review all of the labs from lab 1 to lab 5 and go over the homeworks.  
