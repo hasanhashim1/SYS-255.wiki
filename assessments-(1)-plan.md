@@ -1,1 +1,2 @@
-My plan is to review all of the labs from lab 1 to lab 5 and go over the homeworks.  
+My plan is to review all of the labs from lab 1 to lab 5 and go over the homework. 
+First I will review how to set up a DHCP. Then I will review to set up a DNS server using a Windows server and configure the IP Address, Netmask, Gateway, and DNS. Review how to set up an SSH and how to secure it. Review the group policy on the windows server. and finally reviewing the recording lecture to make sure that I didn't forget anything.
